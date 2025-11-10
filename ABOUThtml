@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About | Food Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Food Blog</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container about">
+  <img src="https://www.w3schools.com/w3images/chef.jpg" alt="Chef">
+  <h2>About Me</h2>
+  <p>Hello! I'm Alex, a passionate food lover who enjoys exploring different cuisines and recipes. I created this blog to share my favorite dishes and cooking tips with you.</p>
+</div>
+
+<footer>© 2025 Food Blog. All rights reserved.</footer>
+</body>
+</html>

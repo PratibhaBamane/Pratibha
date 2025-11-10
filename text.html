@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Styling Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 40px;
+        }
+
+        /* Paragraph 1 – Normal text */
+        .p1 {
+            letter-spacing: 2px;
+            word-spacing: 5px;
+            line-height: 30px;
+            color: #333;
+        }
+
+        /* Paragraph 2 – Big letter spacing */
+        .p2 {
+            letter-spacing: 20px;
+            color: #0077b6;
+            font-weight: bold;
+        }
+
+        /* Paragraph 3 – Big word spacing */
+        .p3 {
+            word-spacing: 40px;
+            color: #d00000;
+        }
+
+        /* Paragraph 4 – Increased line height */
+        .p4 {
+            line-height: 50px;
+            background-color: #ffe5b4;
+            padding: 10px;
+        }
+
+        /* Paragraph 5 – Vertical text (top to bottom, right to left) */
+        .p5 {
+            writing-mode: vertical-rl;
+            letter-spacing: 10px;
+            background-color: #bde0fe;
+            padding: 15px;
+            width: fit-content;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <p class="p1">This is paragraph one. It has normal spacing and line height for easy reading.</p>
+
+    <p class="p2">This is paragraph two with large letter spacing.</p>
+
+    <p class="p3">This is paragraph three where words are widely spaced apart.</p>
+
+    <p class="p4">This is paragraph four showing increased line height. Each line has extra vertical space to make it
+        look airy and readable.</p>
+
+    <p class="p5">This is paragraph five. The text runs vertically from top to bottom, right to left.</p>
+
+</body>
+
+</html>

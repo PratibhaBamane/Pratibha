@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exact Wireframe Layout</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #fff;
+    }
+
+    /* Outer frame */
+    .outer {
+      border: 4px solid black;
+      padding: 10px;
+      width: 900px;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Inner frame */
+    .inner {
+      border: 3px solid black;
+      width: 95%;
+      height: 85%;
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+    }
+
+    /* Left section */
+    .left {
+      border: 3px solid black;
+      width: 45%;
+      display: flex;
+      justify-content: space-evenly;
+      align-items: center;
+    }
+
+    .left-box {
+      width: 120px;
+      height: 200px;
+      border: 3px solid black;
+    }
+
+    /* Right section */
+    .right {
+      border: 3px solid black;
+      width: 45%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 10px;
+    }
+
+    .right-top {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .right-top-left {
+      width: 150px;
+      height: 100px;
+      border: 3px solid black;
+    }
+
+    .right-top-right {
+      width: 150px;
+      height: 100px;
+      border: 3px solid black;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 5px;
+    }
+
+    .small-box {
+      width: 40px;
+      height: 40px;
+      border: 3px solid black;
+    }
+
+    .right-bottom {
+      width: 150px;
+      height: 100px;
+      border: 3px solid black;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="outer">
+    <div class="inner">
+      
+      <!-- Left Section -->
+      <div class="left">
+        <div class="left-box"></div>
+        <div class="left-box"></div>
+      </div>
+
+      <!-- Right Section -->
+      <div class="right">
+        <div class="right-top">
+          <div class="right-top-left"></div>
+          <div class="right-top-right">
+            <div class="small-box"></div>
+            <div class="small-box"></div>
+          </div>
+        </div>
+        <div class="right-bottom"></div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
